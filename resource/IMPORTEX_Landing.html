@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>IMPORTEX — Compra en USA sin complicaciones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <span class="mark"><i data-lucide="package-2"></i></span>
+      IMPORTEX
+    </a>
+    <nav class="nav">
+      <a href="#promociones">Promociones</a>
+      <a href="#shopper">Personal Shopper</a>
+      <a href="#casillero">Casillero USA</a>
+      <a href="#empresas">Empresas</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-cta">
+      <a href="#" class="btn btn-wa" data-wa><i data-lucide="message-circle"></i> Comprar por WhatsApp</a>
+      <button class="burger" id="burger" aria-label="Menú"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile drawer -->
+<div class="drawer" id="drawer">
+  <div class="drawer-scrim" data-close-drawer></div>
+  <div class="drawer-panel">
+    <button class="drawer-close" data-close-drawer aria-label="Cerrar"><i data-lucide="x"></i></button>
+    <a href="#promociones" data-close-drawer>Promociones</a>
+    <a href="#shopper" data-close-drawer>Personal Shopper</a>
+    <a href="#casillero" data-close-drawer>Casillero USA</a>
+    <a href="#empresas" data-close-drawer>Empresas</a>
+    <a href="#faq" data-close-drawer>FAQ</a>
+    <a href="#" class="btn btn-wa" data-wa data-close-drawer><i data-lucide="message-circle"></i> Comprar por WhatsApp</a>
+  </div>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <image-slot id="hero-bg" shape="rect" fit="cover" placeholder="Imagen de fondo — logística / camión / compras USA"></image-slot>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="hero-tag"><span class="dot"></span> Ofertas nuevas de USA cada día</span>
+        <h1 id="hero-title">Compra en USA sin complicaciones y aprovecha ofertas increíbles.</h1>
+        <p class="hero-sub">Te ayudamos a comprar productos en promoción desde Estados Unidos, los traemos a Colombia y te los entregamos de forma rápida, segura y confiable.</p>
+        <div class="hero-actions">
+          <a href="#promociones" class="btn btn-sky btn-lg">Ver promociones <i data-lucide="arrow-right"></i></a>
+          <a href="#" class="btn btn-wa btn-lg" data-wa><i data-lucide="message-circle"></i> Comprar por WhatsApp</a>
+        </div>
+        <ul class="hero-benefits">
+          <li><i data-lucide="badge-check"></i> Productos originales</li>
+          <li><i data-lucide="shield-check"></i> Compras seguras</li>
+          <li><i data-lucide="truck"></i> Envíos a toda Colombia</li>
+          <li><i data-lucide="credit-card"></i> Pagos fáciles</li>
+          <li><i data-lucide="headphones"></i> Atención personalizada</li>
+        </ul>
+      </div>
+      <div class="hero-cards">
+        <div class="float-card c1">
+          <span class="badge-disc">-30%</span>
+          <div class="fc-img"><image-slot id="hero-prod-1" shape="rounded" radius="14" placeholder="Producto"></image-slot></div>
+          <div class="fc-body">
+            <div class="fc-name">Apple Watch Ultra</div>
+            <div class="fc-price"><span class="fc-now">$799</span><span class="fc-was">$1.149</span></div>
+          </div>
+        </div>
+        <div class="float-card c2">
+          <span class="badge-disc" style="top:auto;bottom:130px;left:16px;">-45%</span>
+          <div class="fc-img"><image-slot id="hero-prod-2" shape="rounded" radius="14" placeholder="Producto"></image-slot></div>
+          <div class="fc-body">
+            <div class="fc-name">Nike Air Max</div>
+            <div class="fc-price"><span class="fc-now">$120</span><span class="fc-was">$210</span></div>
+          </div>
+        </div>
+        <div class="hero-stat">
+          <div class="n">+15.000</div>
+          <div class="l">pedidos entregados en Colombia</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRODUCTOS ===================== -->
+<section class="section products" id="promociones">
+  <div class="container">
+    <div class="products-head reveal">
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="eyebrow">Ofertas de temporada USA</span>
+        <h2>Lo mejor de las tiendas de Estados Unidos</h2>
+        <p class="lead">Traemos productos en promoción con descuentos exclusivos
+y los entregamos directo a tu puerta.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Todo</button>
+        <button class="filter" data-filter="tecnologia">Tecnología</button>
+        <button class="filter" data-filter="sneakers">Sneakers</button>
+        <button class="filter" data-filter="moda">Moda</button>
+        <button class="filter" data-filter="belleza">Belleza</button>
+        <button class="filter" data-filter="hogar">Hogar</button>
+      </div>
+    </div>
+    <div class="product-grid reveal" id="product-grid"></div>
+  </div>
+</section>
+
+<!-- ===================== CÓMO FUNCIONA ===================== -->
+<section class="section how">
+  <div class="container">
+    <div class="how-top reveal">
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="eyebrow" style="color:var(--sky)">¿Cómo funciona IMPORTEX?</span>
+        <h2>Dos caminos simples para comprar en USA</h2>
+        <p class="lead">De forma segura, rápida y sin complicaciones 
+tú eliges cómo quieres comprar.</p>
+      </div>
+      <div class="car-nav">
+        <button class="car-btn" data-how="prev" aria-label="Anterior"><i data-lucide="arrow-left"></i></button>
+        <button class="car-btn" data-how="next" aria-label="Siguiente"><i data-lucide="arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="how-track-wrap">
+      <div class="how-track" id="how-track">
+        <article class="how-card">
+          <div class="hc-icon"><i data-lucide="tag"></i></div>
+          <div>
+            <span class="camino">Camino A — Productos publicados por IMPORTEX</span>
+            <h3>Elige una promoción y nosotros la traemos por ti</h3>
+            <ol class="how-steps">
+              <li><span class="num">1</span><span class="txt">Ves la promoción que te interesa.</span></li>
+              <li><span class="num">2</span><span class="txt">Solicitas el producto por WhatsApp.</span></li>
+              <li><span class="num">3</span><span class="txt">Realizas un abono del 50%.</span></li>
+              <li><span class="num">4</span><span class="txt">Recibes en casa o recoges en oficina y cancelas el saldo restante.</span></li>
+            </ol>
+          </div>
+        </article>
+        <article class="how-card">
+          <div class="hc-icon"><i data-lucide="link"></i></div>
+          <div>
+            <span class="camino">Camino B — Personal Shopper</span>
+            <h3>Envíanos el link y compramos por ti</h3>
+            <ol class="how-steps">
+              <li><span class="num">1</span><span class="txt">Nos envías el link del producto que quieres.</span></li>
+              <li><span class="num">2</span><span class="txt">Nosotros lo compramos por ti en USA.</span></li>
+              <li><span class="num">3</span><span class="txt">Lo llevamos hasta tu puerta o te lo entregamos.</span></li>
+            </ol>
+          </div>
+        </article>
+        <article class="how-card">
+          <div class="hc-icon"><i data-lucide="shield-check"></i></div>
+          <div>
+            <span class="camino">Siempre incluido</span>
+            <h3>Compra protegida de principio a fin</h3>
+            <ol class="how-steps">
+              <li><span class="num">1</span><span class="txt">Seguimiento de tu pedido en cada etapa.</span></li>
+              <li><span class="num">2</span><span class="txt">Productos 100% originales y verificados.</span></li>
+              <li><span class="num">3</span><span class="txt">Atención personalizada por WhatsApp.</span></li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PERSONAL SHOPPER ===================== -->
+<section class="section shopper" id="shopper">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="color:var(--navy)">Personal Shopper</span>
+      <h2>¿Viste algo en Amazon, Shein, Nike o cualquier tienda de USA?</h2>
+      <p class="lead">Cotiza y compra de forma segura sin preocuparte por aduanas
+ni casilleros complicados.</p>
+    </div>
+    <div class="marquee">
+      <div class="marquee-track" id="marquee-track">
+        <span class="brand">AMAZON</span><span class="brand">NIKE</span><span class="brand">SHEIN</span>
+        <span class="brand">APPLE</span><span class="brand">ADIDAS</span><span class="brand">WALMART</span>
+        <span class="brand">BEST BUY</span><span class="brand">SEPHORA</span>
+      </div>
+    </div>
+    <div class="quote-card reveal">
+      <form class="quote-form" id="quote-form">
+        <div class="link-input">
+          <i data-lucide="link-2"></i>
+          <input type="url" id="quote-link" placeholder="Pega el link de tu producto aquí..." required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg"><i data-lucide="calculator"></i> Cotizar mi compra ahora</button>
+        <p class="quote-note"><i data-lucide="clock"></i> Respuesta promedio: 15 minutos (horario comercial)</p>
+      </form>
+      <div class="quote-ok" id="quote-ok">
+        <div class="ok-ic"><i data-lucide="check"></i></div>
+        <h4>¡Recibimos tu link!</h4>
+        <p>Te enviaremos la cotización por WhatsApp en pocos minutos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CASILLERO ===================== -->
+<section class="section locker" id="casillero">
+  <div class="container">
+    <div class="locker-grid">
+      <div class="reveal">
+        <span class="eyebrow">Casillero en USA</span>
+        <h2 style="font-size:clamp(28px,3.4vw,42px); margin-top:14px;">Compra directamente en USA y recibe en Colombia</h2>
+        <p style="margin-top:16px; color:var(--muted); font-size:18px; max-width:48ch;">Te asignamos una dirección en Estados Unidos para recibir tus compras y nosotros nos encargamos del resto.</p>
+        <div class="feature-list">
+          <div class="feature-item"><span class="fi-ic"><i data-lucide="map-pin"></i></span><span>Dirección física en USA</span></div>
+          <div class="feature-item"><span class="fi-ic"><i data-lucide="boxes"></i></span><span>Consolidación de paquetes</span></div>
+          <div class="feature-item"><span class="fi-ic"><i data-lucide="radar"></i></span><span>Seguimiento de pedidos</span></div>
+          <div class="feature-item"><span class="fi-ic"><i data-lucide="piggy-bank"></i></span><span>Menores costos de envío</span></div>
+          <div class="feature-item"><span class="fi-ic"><i data-lucide="truck"></i></span><span>Entrega nacional</span></div>
+          <div class="feature-item"><span class="fi-ic"><i data-lucide="search"></i></span><span>Artículos que no consigues acá</span></div>
+        </div>
+        <a href="#" class="btn btn-primary btn-lg" data-wa style="margin-top:30px;">Solicitar casillero <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="locker-visual reveal">
+        <image-slot id="locker-img" shape="rect" fit="cover" placeholder="Foto — bodega / paquetes / casillero USA"></image-slot>
+        <div class="locker-addr">
+          <span class="flag">🇺🇸</span>
+          <div>
+            <div class="la-t">Tu dirección asignada</div>
+            <div class="la-a">Miami, FL · Casillero IMPORTEX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EMPRESAS ===================== -->
+<section class="section biz" id="empresas">
+  <div class="container">
+    <div class="biz-block reveal">
+      <div>
+        <span class="eyebrow">Importación y exportación</span>
+        <h2>También ayudamos a empresas y emprendedores</h2>
+        <p>Gestionamos procesos de importación y exportación de productos de forma segura y eficiente.</p>
+        <a href="#" class="btn btn-sky" data-wa>Hablar con un asesor <i data-lucide="arrow-right"></i></a>
+      </div>
+      <ul class="biz-services">
+        <li><i data-lucide="container"></i> Importaciones comerciales</li>
+        <li><i data-lucide="layers"></i> Compras al por mayor</li>
+        <li><i data-lucide="route"></i> Gestión logística</li>
+        <li><i data-lucide="plane"></i> Exportaciones</li>
+        <li><i data-lucide="file-check"></i> Asesoría aduanera</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BENEFICIOS ===================== -->
+<section class="section benefits">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Por qué IMPORTEX</span>
+      <h2>Comprar productos importados ahora es más fácil</h2>
+    </div>
+    <div class="benefit-grid reveal" id="benefit-grid"></div>
+  </div>
+</section>
+
+<!-- ===================== URGENCIA ===================== -->
+<section class="section-sm urgency">
+  <div class="container urgency-inner reveal">
+    <div class="u-txt">
+      <h2><span class="pulse"></span> Las ofertas cambian rápido</h2>
+      <p>Paga por transferencia y asegura tus productos rápidamente antes de que se agoten.</p>
+    </div>
+    <a href="#promociones" class="btn btn-sky btn-lg">Ver promociones disponibles <i data-lucide="arrow-right"></i></a>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIOS ===================== -->
+<section class="section testi">
+  <div class="container">
+    <div class="testi-head reveal">
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="eyebrow">Nuestros clientes</span>
+        <h2>Lo que dicen quienes compran con IMPORTEX</h2>
+      </div>
+      <div class="car-nav">
+        <button class="car-btn" data-testi="prev" aria-label="Anterior" style="border-color:var(--line); color:var(--navy); background:#fff;"><i data-lucide="arrow-left"></i></button>
+        <button class="car-btn" data-testi="next" aria-label="Siguiente" style="border-color:var(--line); color:var(--navy); background:#fff;"><i data-lucide="arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="testi-track-wrap">
+      <div class="testi-track" id="testi-track"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Resolvemos tus dudas</span>
+      <h2>Preguntas frecuentes</h2>
+    </div>
+    <div class="faq-list reveal" id="faq-list"></div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="section final">
+  <div class="container final-inner reveal">
+    <h2>Las mejores ofertas de USA llegan primero a IMPORTEX</h2>
+    <p>Compra productos importados de forma rápida, segura y sin complicaciones.</p>
+    <div class="final-actions">
+      <a href="#promociones" class="btn btn-sky btn-lg">Ver promociones</a>
+      <a href="#" class="btn btn-outline-light btn-lg" data-wa><i data-lucide="message-circle"></i> Escribir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="#top" class="logo"><span class="mark"><i data-lucide="package-2"></i></span> IMPORTEX</a>
+        <p class="footer-desc">Compras en USA, personal shopper, casillero e importaciones para Colombia.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" data-wa aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#promociones">Promociones</a></li>
+          <li><a href="#shopper">Personal Shopper</a></li>
+          <li><a href="#casillero">Casillero USA</a></li>
+          <li><a href="#empresas">Importación y exportación</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Ayuda</h5>
+        <ul>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="#" data-wa>Cotizar un producto</a></li>
+          <li><a href="#" data-wa>Seguimiento de pedido</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="#" data-wa class="contact-item"><i data-lucide="message-circle"></i> WhatsApp</a></li>
+          <li><a href="mailto:hola@importex.co" class="contact-item"><i data-lucide="mail"></i> hola@importex.co</a></li>
+          <li><span class="contact-item"><i data-lucide="map-pin"></i> Bogotá · Miami</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 IMPORTEX. Todos los derechos reservados.</span>
+      <div style="display:flex; gap:22px;">
+        <a href="#">Términos</a>
+        <a href="#">Privacidad</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- mount point for tweaks panel -->
+<div id="tweaks-root"></div>
+
+<template id="__bundler_thumbnail">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <rect width="100" height="100" fill="#0D1A2D"/>
+    <rect x="28" y="34" width="44" height="34" rx="5" fill="#43ABEE"/>
+    <path d="M28 44 L72 44" stroke="#0D1A2D" stroke-width="3"/>
+    <rect x="44" y="30" width="12" height="10" rx="2" fill="#0062BE"/>
+  </svg>
+</template>
+
+<!-- scripts -->
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="image-slot.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks-app.jsx"></script>
+</body>
+</html>

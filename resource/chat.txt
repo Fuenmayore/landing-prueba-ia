@@ -1,0 +1,169 @@
+IA
+Vamos a replicar esta mismo diseno de landing
+
+Let me check what's been completed so far and finish the remaining components.
+
+The landing page is now complete. Here's a summary of what was built:
+
+Header — fixed with scroll-aware glass effect, nav links, WhatsApp CTA, and mobile drawer
+Hero — dark navy section with background image, overlay, floating product cards with animations, and benefit pills
+Products — filterable 4-column grid with category badges, discount tags, and "Lo quiero" WhatsApp links
+¿Cómo funciona? — dark navy carousel with 3 cards (Camino A, Personal Shopper, Compra protegida)
+Personal Shopper — gradient section with animated brand marquee and link-to-quote form
+Casillero — two-column layout with feature grid and address badge overlay on photo
+Empresas — dark navy card with services list and radial glow effect
+Beneficios — 3-column hover-interactive benefit cards
+Urgencia — dark strip with pulsing dot animation
+Testimonios — carousel with star ratings and avatar photos
+FAQ — accordion with smooth expand/collapse
+Final CTA + Footer — dark sections with all links and social icons
+el fondo no debe tener imagen, solo el color 632c7b
+
+I'll update the selected overlay div to show the solid color. There's also a background image <img> tag above this element that will still load behind it — I can remove it too, but that's outside your selection. Let me know if you'd like me to clean that up as well.
+
+For now, changing only the selected element:
+
+The overlay is now a solid #632c7b that covers the full hero. The background <img> above it is still in the DOM but fully hidden — want me to remove it to keep the code clean?
+
+Toda esta seccion tanto textos como tag deben ir centrado
+
+Listo. El encabezado, texto descriptivo y los botones de filtro ahora están centrados horizontalmente.
+
+Todas las imagen de productos deben ser del mismo tamaño, veo unas mas largas que otras
+
+The image container uses aspectRatio: "1/1" but can render inconsistently inside a flex column. I'll replace it with a fixed height to guarantee all images are exactly the same size.
+
+Listo. Todas las imágenes de producto ahora tienen una altura fija de 220px, por lo que se verán uniformes sin importar las dimensiones originales de cada foto.
+
+el button o cta de lo quiero, el fondo debe ser color 632c7b
+
+Listo. El botón "Lo quiero" ahora tiene fondo #632c7b.
+
+Listo. Los CTAs subieron 20px más (ahora en marginTop: -16).
+
+SUBE ESTOS DOS BOTONES 70 PX HACIA ARRIBA
+
+Listo. Los dos botones subieron 70px con marginTop: -70, y también limpié el className corrupto del primer enlace.
+
+FONDO MORADO MEJOR
+
+Listo. El botón "Rastrear mi paquete" ahora usa fondo morado #632c7b cuando el header está en modo scrolled.
+
+Necesito diseñar una página individual para el CTA “Rastrear mi paquete” de IMPORTEX.
+
+Esta página debe abrirse cuando el usuario haga clic en el botón “Rastrear mi paquete” del menú principal.
+
+El objetivo de esta página es que el usuario pueda iniciar sesión o registrarse para consultar los datos de rastreo de su pedido.
+
+La página debe mantener la misma identidad visual que hemos venido trabajando para IMPORTEX:
+
+paleta de colores tipografía estilo de botones bordes redondeados sombras suaves estética moderna, limpia y confiable Paleta de colores
+
+Usar la paleta visual de IMPORTEX:
+
+Morado principal del hero actual Azul celeste para acentos y botones secundarios Verde WhatsApp para acciones relacionadas con compra o contacto Blanco para tarjetas y formularios Gris muy claro para fondos suaves Texto principal en azul oscuro / casi negro
+
+Colores de referencia:
+
+--purple-main: #642878; --blue-accent: #43ABEE; --blue-main: #0062BE; --dark-text: #0D1A2D; --light-bg: #F7F8FC; --white: #FFFFFF; --whatsapp-green: #25D366; Estructura general de la página
+
+Diseñar una página completa tipo landing interna con:
+
+Header / menú superior igual al de la landing principal. Hero de rastreo. Card central de acceso. Bloque informativo de beneficios. Sección de ayuda o contacto. Footer igual al de la landing principal. Header
+
+Mantener el mismo header de la landing principal:
+
+Logo IMPORTEX a la izquierda. Menú: Promociones Personal Shopper Casillero USA Envíos internacionales FAQ Botón secundario: Rastrear mi paquete Botón verde: Comprar
+
+El botón “Rastrear mi paquete” debe verse activo o resaltado porque el usuario está en esta página.
+
+Puede mantenerse como botón morado con borde claro o con fondo más claro para indicar estado activo.
+
+Hero de la página
+
+Crear un hero interno con fondo morado principal.
+
+Debe ser más compacto que el hero principal, pero mantener el estilo premium.
+
+Contenido del hero
+
+Título principal:
+
+Rastrea tu paquete de forma segura
+
+Subtítulo:
+
+Inicia sesión o crea una cuenta para consultar el estado de tus pedidos, historial de entregas y actualizaciones en tiempo real.
+
+Agregar pequeños elementos visuales relacionados con rastreo:
+
+ícono de ubicación línea de ruta caja check de entrega mini mapa abstracto puntos de tracking
+
+El hero debe sentirse tecnológico, confiable y logístico.
+
+Card principal de acceso
+
+Debajo o superpuesta parcialmente sobre el hero, crear una card grande centrada con fondo blanco.
+
+Esta card debe tener bordes redondeados grandes, sombra suave y mucho espacio interno.
+
+La card debe permitir dos opciones:
+
+Opción 1: Iniciar sesión
+
+Título:
+
+Inicia sesión para rastrear
+
+Texto corto:
+
+Accede a tu cuenta para ver el estado actualizado de tus paquetes.
+
+Campos:
+
+Correo electrónico Contraseña
+
+Botón principal:
+
+Ingresar y rastrear
+
+Link pequeño:
+
+¿Olvidaste tu contraseña?
+
+Opción 2: Registrarse
+
+Incluir una pestaña o selector superior dentro de la card:
+
+Iniciar sesión Crear cuenta
+
+Cuando el usuario selecciona Crear cuenta, mostrar campos:
+
+Nombre completo Correo electrónico Teléfono Contraseña Confirmar contraseña
+
+Botón:
+
+Crear cuenta y rastrear
+
+Texto pequeño:
+
+Al crear tu cuenta podrás consultar tus pedidos, recibir actualizaciones y guardar tu historial de envíos.
+
+Para completar esto necesito hacer cambios fuera del elemento seleccionado:
+
+Crear el componente TrackingPage.tsx con toda la página de rastreo
+Agregar la ruta /rastrear al router de la app
+Cambiar el botón de href={WA_URL} a href="/rastrear" (enlace interno)
+
+
+
+Voy a revisar el router y crear la página de rastreo.
+
+Todo listo. Se creó la página /rastrear con hero morado compacto, card central con tabs de login/registro, sección de 3 beneficios y bloque de ayuda por WhatsApp. El botón "Rastrear mi paquete" del header ahora navega a esa ruta interna.
+
+la pagina interna de rastrear mi paquete esta cargando muy lenta al momento de visualizar. soluciona ese problema
+
+El problema es que TrackingPage se carga de forma síncrona con el bundle principal. La solución es usar lazy loading con React.lazy y Suspense en el router.
+
+Listo. TrackingPage y ProductDetail ahora se cargan con lazy loading — solo se descargan cuando el usuario navega a esas rutas, no al cargar la landing inicial. Mientras carga muestra un spinner morado centrado.
+

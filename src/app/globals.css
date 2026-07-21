@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0d1a2d;
+
+  /* IMPORTEX brand palette */
+  --importex-purple: #632c7b;
+  --importex-purple-2: #642878;
+  --importex-sky: #43abee;
+  --importex-blue: #0062be;
+  --importex-navy: #0d1a2d;
+  --importex-mist: #f7f8fc;
+  --importex-whatsapp: #25d366;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-sora);
+
+  --color-importex-purple: var(--importex-purple);
+  --color-importex-purple-2: var(--importex-purple-2);
+  --color-importex-sky: var(--importex-sky);
+  --color-importex-blue: var(--importex-blue);
+  --color-importex-navy: var(--importex-navy);
+  --color-importex-mist: var(--importex-mist);
+  --color-importex-whatsapp: var(--importex-whatsapp);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-sora), system-ui, sans-serif;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--rot, 0deg));
+  }
+  50% {
+    transform: translateY(-14px) rotate(var(--rot, 0deg));
+  }
+}
+
+@keyframes marq {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
